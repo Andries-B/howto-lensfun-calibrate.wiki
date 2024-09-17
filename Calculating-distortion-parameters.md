@@ -1,5 +1,3 @@
-# Calculating distortion parameters
-
 Note: original full text and images at https://pixls.us/articles/create-lens-calibration-data-for-lensfun/
 
 Summary 
